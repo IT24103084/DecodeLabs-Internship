@@ -35,36 +35,18 @@ Credit-Risk-Prediction-DecodeLabs/
 ├── data/
 │   └── credit_risk_dataset.csv
 │
+├── notebooks/
+│   ├── 01_data_understanding.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   ├── 03_feature_engineering.ipynb
+│   ├── 04_eda_visualization.ipynb
+│   └── 05_model_building.ipynb
+│
 ├── outputs/
 │   ├── cleaned_credit_risk_dataset.csv
 │   ├── feature_engineered_credit_risk_dataset.csv
 │   ├── feature_importance.csv
-│   ├── task1_dataset_understanding.txt
-│   ├── task2_cleaning_summary.txt
-│   ├── task3_feature_engineering_summary.txt
-│   ├── task4_eda_summary.txt
-│   ├── task5_model_summary.txt
-│   │
 │   └── graphs/
-│       ├── loan_status_distribution.png
-│       ├── income_distribution.png
-│       ├── loan_amount_distribution.png
-│       ├── loan_status_by_home_ownership.png
-│       ├── loan_status_by_loan_intent.png
-│       ├── loan_status_by_loan_grade.png
-│       ├── risk_score_vs_loan_status.png
-│       ├── correlation_heatmap.png
-│       ├── logistic_regression_confusion_matrix.png
-│       ├── random_forest_confusion_matrix.png
-│       └── top_10_feature_importance.png
-│
-├── src/
-│   ├── task1_data_understanding.py
-│   ├── task2_data_cleaning.py
-│   ├── task3_feature_engineering.py
-│   ├── task4_eda_visualization.py
-│   ├── task5_model_building.py
-│   └── run_all.py
 │
 ├── README.md
 ├── requirements.txt
