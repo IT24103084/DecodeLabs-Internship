@@ -1,0 +1,12 @@
+TASK 3: FEATURE ENGINEERING SUMMARY
+===================================
+
+Created new features:
+- age_group
+- income_level
+- loan_amount_category
+- interest_rate_category
+- credit_history_category
+- risk_score
+
+The risk_score was created using income, loan percent income, interest rate, previous default history, and employment length.
